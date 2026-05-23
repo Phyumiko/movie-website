@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Movies</title>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header>
+
+    <div class="logo">
+      MovieX
+    </div>
+
+    <nav>
+
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="contact.html">Contact</a>
+
+    </nav>
+
+  </header>
+
+
+  <section class="movies-page">
+
+    <h1>Popular Movies</h1>
+
+    <div class="movie-grid">
+
+      <div class="movie-box" onclick="openMovie(
+        'Dark Night',
+        'https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?q=80&w=1200&auto=format&fit=crop',
+        'An action movie full of adventure and suspense.'
+      )">
+
+        <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Dark Night</h3>
+
+      </div>
+
+      <div class="movie-box" onclick="openMovie(
+        'Future World',
+        'https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?q=80&w=1200&auto=format&fit=crop',
+        'A futuristic sci-fi movie with amazing visuals.'
+      )">
+
+        <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Future World</h3>
+
+      </div>
+
+      <div class="movie-box" onclick="openMovie(
+        'Lost City',
+        'https://images.unsplash.com/photo-1440404653325-ab127d49abc1?q=80&w=1200&auto=format&fit=crop',
+        'Adventure movie with mystery and action.'
+      )">
+
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Lost City</h3>
+
+      </div>
+
+      <div class="movie-box" onclick="openMovie(
+        'Last Hero',
+        'https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1200&auto=format&fit=crop',
+        'Heroic story with emotional scenes and action.'
+      )">
+
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Last Hero</h3>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <div class="popup" id="popup">
+
+    <div class="popup-content">
+
+      <span class="close" onclick="closeMovie()">
+        ×
+      </span>
+
+      <img id="popup-img">
+
+      <h2 id="popup-title"></h2>
+
+      <p id="popup-desc"></p>
+
+      <button onclick="watchMovie()">Watch Trailer</button>
+
+    </div>
+
+  </div>
+
+  <script src="assets/js/script.js"></script>
+
+</body>
+</html>
